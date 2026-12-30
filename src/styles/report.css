@@ -60,6 +60,12 @@ strong {
   letter-spacing:-.6px;
 }
 
+.logo {
+  display:block;
+  width:auto;
+  height:36px;
+}
+
 a {
   text-decoration:none;
   font-weight:600;
@@ -1388,8 +1394,8 @@ nav {
   header .wrap strong {
     font-size:12px;
   }
-  header .wrap strong svg {
-    width:24px;
+  header .wrap .logo {
+    height:24px;
   }
 }
 
