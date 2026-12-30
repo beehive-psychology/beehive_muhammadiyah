@@ -33,6 +33,19 @@ Tautan di QR demo mengikuti alamat tempat halaman dibuka. Bila dibuka lewat `fil
 
 Bangun ulang, lalu timpa isi folder web. File di `assets/` bernama hash, jadi aman di-cache lama; halaman HTML sebaiknya tidak di-cache (sudah diatur di contoh).
 
+## GitHub Pages
+
+Alamat: https://beehive-psychology.github.io/beehive_muhammadiyah/ (demo di `/demo.html`). Isinya dari branch `gh-pages`, yang tidak terbarui otomatis. Setelah ada perubahan, bangun dan kirim ulang (Git Bash):
+
+```
+npm test && npm run build
+git fetch origin gh-pages
+git worktree add ../gh-pages gh-pages
+cd ../gh-pages && git rm -rq . && cp -r ../beehive/dist/. . && touch .nojekyll
+git add -A && git commit -m "deploy" && git push origin gh-pages
+cd ../beehive && git worktree remove ../gh-pages
+```
+
 ## Yang perlu dikonfirmasi dengan admin
 
 - Jenis server (Nginx/Apache) dan domain akhir.

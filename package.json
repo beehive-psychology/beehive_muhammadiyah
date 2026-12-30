@@ -6,7 +6,7 @@
   "description": "Laporan Potret Potensi Generasi Muhammadiyah dan dashboard demo asesmen (Beehive Psikologi).",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/beehive-psychology/beehive-muhammadiyah.git"
+    "url": "git+https://github.com/beehive-psychology/beehive_muhammadiyah.git"
   },
   "scripts": {
     "dev": "vite",
